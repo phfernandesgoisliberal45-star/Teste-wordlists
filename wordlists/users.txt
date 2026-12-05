@@ -1,0 +1,6 @@
+root
+admin
+msfadmin
+user
+service
+postgres
